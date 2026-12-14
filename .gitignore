@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pdf
+NCERT_RAG_DATA/
+generated/
+extracted/
+.env
+.env.*
+*.key
+*.pem
+
+*.zip
+Class_11/
+Class_12/
+/manifest.json
